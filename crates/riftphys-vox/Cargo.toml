@@ -1,0 +1,18 @@
+[package]
+name = "riftphys-vox"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[features]
+default = []
+gpu-wgpu = ["dep:wgpu", "dep:pollster", "dep:bytemuck"]
+
+[dependencies]
+bitvec = "1"
+glam = { workspace = true, features = ["bytemuck"] }
+riftphys-materials = { path = "../riftphys-materials" }
+
+wgpu = { workspace = true, optional = true, features = ["wgsl"] }
+pollster = { version = "0.3",  optional = true }
+bytemuck = { version = "1.15", features = ["derive"], optional = true }

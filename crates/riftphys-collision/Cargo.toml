@@ -1,0 +1,13 @@
+[package]
+name = "riftphys-collision"
+version = "0.2.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+riftphys-core = { path = "../riftphys-core" }
+riftphys-geom = { path = "../riftphys-geom" }
+riftphys-materials = { path = "../riftphys-materials" }
+rayon = "1.8"
+glam = { workspace = true }
+rustc-hash = "2.1.1"

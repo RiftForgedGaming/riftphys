@@ -1,0 +1,27 @@
+[package]
+name = "riftphys-world"
+version = "0.2.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+libm = "0.2"
+riftphys-core      = { path = "../riftphys-core" }
+riftphys-geom      = { path = "../riftphys-geom" }
+riftphys-collision = { path = "../riftphys-collision" }
+riftphys-dynamics  = { path = "../riftphys-dynamics" }
+riftphys-viz       = { path = "../riftphys-viz" }
+riftphys-gravity   = { path = "../riftphys-gravity" }
+riftphys-articulation = { path = "../riftphys-articulation" }
+riftphys-terrain = { path = "../riftphys-terrain" }
+riftphys-query = { path = "../riftphys-query" }
+riftphys-materials = { path = "../riftphys-materials" }
+riftphys-controllers = { path = "../riftphys-controllers" }
+riftphys-vox = { path = "../riftphys-vox" }
+
+
+riftphys-vehicles = { path = "../riftphys-vehicles" }
+
+glam               = { workspace = true }
+blake3 = "1.8.2"
+rayon = "1.11.0"

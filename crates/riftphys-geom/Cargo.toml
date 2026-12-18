@@ -1,0 +1,18 @@
+[package]
+name = "riftphys-geom"
+version = "0.2.0"
+edition = "2021"
+license = "Apache-2.0"
+rust-version = "1.76"
+
+[features]
+default = []
+serde = ["dep:serde", "riftphys-core/serde"]
+
+# Tripwire only. If someone enables this on geom, we hard-error in lib.rs.
+glam-fast-math = []
+
+[dependencies]
+riftphys-core = { path = "../riftphys-core" }
+riftphys-materials = { path = "../riftphys-materials" }
+serde = { workspace = true, optional = true, features = ["derive"] }

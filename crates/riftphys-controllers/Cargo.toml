@@ -1,0 +1,12 @@
+[package]
+name = "riftphys-controllers"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+riftphys-core = { path = "../riftphys-core" }
+
+
+
+glam               = { workspace = true }

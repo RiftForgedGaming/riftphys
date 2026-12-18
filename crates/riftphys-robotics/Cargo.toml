@@ -1,0 +1,18 @@
+[package]
+name = "riftphys-robotics"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Robots in RiftPhys: a four-wheel rover that drives itself on its own simulated sensors"
+
+[dependencies]
+riftphys-core = { path = "../riftphys-core" }
+riftphys-geom = { path = "../riftphys-geom" }
+riftphys-world = { path = "../riftphys-world" }
+riftphys-materials = { path = "../riftphys-materials" }
+riftphys-collision = { path = "../riftphys-collision" }
+glam = { workspace = true }
+libm = "0.2"
+
+[dev-dependencies]
+serde_json = "1.0"

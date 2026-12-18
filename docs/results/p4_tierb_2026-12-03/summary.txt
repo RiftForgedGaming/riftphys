@@ -1,0 +1,5 @@
+== guard start 2026-12-03T11:31:11  cargo test -j 1 -p riftphys-world --test portable_math_guard -- --test-threads 1
+   pid 41060
+== guard exit 0 end 2026-12-03T11:31:13
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.69s
+== windows done 2026-12-03T12:06:43

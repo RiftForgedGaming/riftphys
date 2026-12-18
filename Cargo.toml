@@ -1,0 +1,39 @@
+[workspace]
+members = [
+    "crates/riftphys-core",
+    "crates/riftphys-geom",
+    "crates/riftphys-materials",
+    "crates/riftphys-collision",
+    "crates/riftphys-dynamics",
+    "crates/riftphys-controllers",
+    "crates/riftphys-articulation",
+    "crates/riftphys-gravity",
+    "crates/riftphys-query",
+    "crates/riftphys-terrain",
+    "crates/riftphys-vehicles",
+    "crates/riftphys-viz",
+    "crates/riftphys-vox",
+    "crates/riftphys-world",
+    "crates/riftphys-ffi",
+    "crates/riftphys-reality",
+    "crates/riftphys-acceleration",
+    "crates/riftphys-aero",
+    "crates/riftphys-io",
+    "crates/riftphys-render",
+    "crates/riftphys-locomotion",
+    "crates/riftphys-bench-helpers",
+    "crates/riftphys-robotics",
+    "tools/riftphys-vis-tool",
+    "tools/p4w1-wasm",
+]
+resolver = "2"
+
+[workspace.dependencies]
+wgpu   = "22.0"
+winit  = "=0.30.12"
+bitvec = "1.0"
+
+# Make these explicit so member crates can’t “secretly” drift.
+glam   = { version = "0.27", default-features = false, features = ["libm"] }
+blake3 = { version = "1.5",  default-features = false, features = ["std"] }
+serde  = { version = "1", features = ["derive"] }
